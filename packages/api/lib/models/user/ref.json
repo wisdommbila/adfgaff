@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "user": {
+      "id": 53,
+      "username": "paulina",
+      "phone_number": "234576838583",
+      "email": "alt.zl-3o0ivitr@yopmail.com",
+      "reffered_code": null,
+      "is_verified": true,
+      "first_name": "Seyi",
+      "last_name": "Agbi",
+      "profile": {
+        "profile_picture": null,
+        "cover_image": null,
+        "profile_image": "",
+        "already_stick": false,
+        "already_sticking": false
+      }
+    },
+    "referral_code": "XTVYTB61"
+  }
+]

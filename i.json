@@ -1,0 +1,282 @@
+[
+    {
+        "id": 40,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 13,
+                "username": "syllabus",
+                "email": "syllabus28@gmail.com",
+                "is_verified": false,
+                "first_name": "Akolwole",
+                "last_name": "Owolabi",
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "I need your help with something",
+        "read": false,
+        "created_at": "2025-02-19T20:49:42.190314+01:00"
+    },
+    {
+        "id": 39,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 13,
+                "username": "syllabus",
+                "email": "syllabus28@gmail.com",
+                "is_verified": false,
+                "first_name": "Akolwole",
+                "last_name": "Owolabi",
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Good morning. Hope your day is going well",
+        "read": false,
+        "created_at": "2025-02-19T20:49:12.858433+01:00"
+    },
+    {
+        "id": 38,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 22,
+                "username": "parabellum",
+                "email": "prince2@yopmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Hello",
+        "read": false,
+        "created_at": "2025-02-19T12:01:31.823947+01:00"
+    },
+    {
+        "id": 37,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 22,
+                "username": "parabellum",
+                "email": "prince2@yopmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Hello",
+        "read": false,
+        "created_at": "2025-02-19T08:50:40.660408+01:00"
+    },
+    {
+        "id": 36,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 29,
+                "username": "tiamiyu",
+                "email": "abdulmujeebtiamiyu@gmail.com",
+                "is_verified": false,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Do you have an office?",
+        "read": false,
+        "created_at": "2025-02-18T17:09:03.892912+01:00"
+    },
+    {
+        "id": 35,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 22,
+                "username": "parabellum",
+                "email": "prince2@yopmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Hello",
+        "read": false,
+        "created_at": "2025-02-18T16:39:57.200806+01:00"
+    },
+    {
+        "id": 34,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 22,
+                "username": "parabellum",
+                "email": "prince2@yopmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Hello",
+        "read": false,
+        "created_at": "2025-02-18T16:38:22.158744+01:00"
+    },
+    {
+        "id": 33,
+        "sender": 64,
+        "participants": [
+            {
+                "id": 16,
+                "username": "olamilekan",
+                "email": "abdulmujeebtiaiyu@gmail.com",
+                "is_verified": false,
+                "first_name": "Abdulmujeeb",
+                "last_name": "Tiamiyu",
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            },
+            {
+                "id": 64,
+                "username": "dayo",
+                "email": "dayoniyi88@gmail.com",
+                "is_verified": true,
+                "first_name": null,
+                "last_name": null,
+                "profile": {
+                    "profile_picture": null,
+                    "cover_image": null,
+                    "profile_image": ""
+                }
+            }
+        ],
+        "text": "Hello There",
+        "read": false,
+        "created_at": "2025-02-16T14:49:27.556713+01:00"
+    }
+]
