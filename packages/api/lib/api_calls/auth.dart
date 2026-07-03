@@ -124,15 +124,16 @@ class AuthCalls {
   Future<Common> forgotPassword(Map<String, dynamic> data) async {
     Response response;
     try {
+      print(data);
       response = await dio.post('$path/forgot-password/', data: data);
       debugPrint(response.data.toString());
       return Common.fromJson(response.data);
     } on DioException catch (e) {
-      debugPrint(e.response?.data.runtimeType.toString());
+      print(e.response?.data);
       throw (error(e));
     } catch (e, trace) {
-      debugPrint(e.toString());
-      debugPrint(trace.toString());
+      print(e.toString());
+      print(trace.toString());
       rethrow;
     }
   }
